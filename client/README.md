@@ -19,3 +19,8 @@ If you are developing a production application, we recommend using TypeScript wi
 The client module allows users to register, log in, browse available projects,
 submit project requirements, manage their projects, and interact with proposals
 through the AdFusion platform.
+## Marketer Management
+
+The marketer module enables marketers to manage advertising projects,
+review client requirements, prepare quotations and proposals, and track
+project-related activities through the AdFusion platform.
