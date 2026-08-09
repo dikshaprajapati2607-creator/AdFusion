@@ -1,0 +1,23 @@
+/* Page entry animation */
+#root {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Dropdown fade-scale animation */
+.dropdown-enter {
+  opacity: 0;
+  transform: translateY(-8px) scale(0.97);
+}
+.dropdown-enter-active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+.dropdown-exit {
+  opacity: 1;
+}
+.dropdown-exit-active {
+  opacity: 0;
+  transform: translateY(-6px) scale(0.97);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
